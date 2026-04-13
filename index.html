@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Chatbot - Powered by Google Gemini</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Sidebar for Setup -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <i class="fa-solid fa-robot logo-icon"></i>
+                <h2>Gemini AI</h2>
+            </div>
+
+
+
+            <div class="sidebar-footer">
+                <button id="clear-chat-btn" class="btn-secondary"><i class="fa-solid fa-trash-can"></i> Hapus
+                    Obrolan</button>
+            </div>
+        </aside>
+
+        <!-- Main Chat Area -->
+        <main class="chat-area">
+            <header class="chat-header">
+                <div class="header-info">
+                    <h1>Asisten AI Web</h1>
+                    <span class="status-indicator">
+                        <span class="dot offline" id="connection-dot"></span>
+                        <span id="connection-text">Menunggu API Key</span>
+                    </span>
+                </div>
+            </header>
+
+            <div class="chat-box" id="chat-box">
+                <div class="welcome-screen">
+                    <i class="fa-solid fa-sparkles welcome-icon"></i>
+                    <h2>Halo, saya Asisten AI Anda!</h2>
+                    <p>Saya dapat membantu Anda menjawab pertanyaan, menulis kode, dan banyak lagi.</p>
+                </div>
+            </div>
+
+            <div class="chat-input-container">
+                <form id="chat-form" class="chat-form">
+                    <textarea id="user-input" placeholder="Ketik pesan Anda di sini..." rows="1" disabled></textarea>
+                    <button type="submit" id="send-btn" disabled><i class="fa-solid fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
